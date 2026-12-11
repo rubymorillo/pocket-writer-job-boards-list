@@ -4,6 +4,10 @@ A small but formidable list of places where writers can find jobs and career-rel
 
 ---
 
+## Job Search Tools
+
+- [CareerBoom](https://careerboom.ai): AI career agent that searches jobs, tailors ATS resumes and cover letters, and applies with your approval.
+
 ## Online Writer Community Groups🤳🏽
 
 - [Content & UX Slack](https://contentandux.org/join.html): For UX Writers, Content Strategists, Content Marketers, & Copywriters. Check out the _#job-openings_ channel for open listings and _#career-development_ for resources.
